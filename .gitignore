@@ -1,0 +1,16 @@
+# Hello application
+hello_world
+
+# Build output and generated configuration
+build/
+sdkconfig
+sdkconfig.old
+
+# Generated dependency files
+managed_components/
+dependencies.lock
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
